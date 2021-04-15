@@ -1,2 +1,2 @@
-- > look like drop down menus
+- ``>`` look like drop down menus
 - resume
